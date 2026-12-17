@@ -1,0 +1,15 @@
+{
+  "name": "tour-enquiry-management-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Internship project: a responsive tour enquiry dashboard with secure user accounts.",
+  "scripts": {
+    "setup": "npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently -k -n api,web -c blue,green \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
